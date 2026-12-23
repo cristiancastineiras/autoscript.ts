@@ -34,7 +34,7 @@ jobs:
       # Con changesets pendientes, abre o actualiza la PR "Version Packages".
       - name: Versionado con changesets
         id: changesets
-        uses: changesets/action@v2.1.2
+        uses: changesets/action@v2.2.0
         with:
           version-script: pnpm run version
           commit-message: "chore: version packages"
